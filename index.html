@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baker's Whisk 🍒</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">🍒 Baker's Whisk</div>
+      <p class="tagline"><em>there is no such thing as too much dessert so enjoy some babes</em></p>
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search cakes, cookies, muffins..." autocomplete="off">
+        <button id="search-btn" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </div>
+      <button id="random-btn">🎲 Surprise Me!</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="filter-row">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Dessert">Desserts</button>
+      <button class="filter-btn" data-category="cake">Cakes</button>
+      <button class="filter-btn" data-category="cookie">Cookies</button>
+      <button class="filter-btn" data-category="muffin">Muffins</button>
+    </div>
+
+    <div id="status-message" class="status-message" aria-live="polite"></div>
+    <div id="recipes-container" class="recipes-grid"></div>
+  </main>
+
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal">
+      <button id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>🍒 made with love by <strong>Puspanjali</strong> · powered by <a href="https://www.themealdb.com/api.php" target="_blank" rel="noopener">TheMealDB</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
